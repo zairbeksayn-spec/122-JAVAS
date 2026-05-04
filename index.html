@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Examples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <h1>Game Examples</h1>
+        <div class="hud">
+            <span>Жизни: <strong id="health">5</strong></span>
+            <span>Очки: <strong id="score">0</strong></span>
+            <span>Врагов: <strong id="enemies">0</strong></span>
+        </div>
+        <canvas id="gameCanvas" width="640" height="480"></canvas>
+        <p class="hint">WASD / стрелки — движение, мышь — прицел, клик — стрельба.</p>
+        <p class="hint">Откройте `game.py` и `main.cpp` для консольных примеров.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
